@@ -26,6 +26,8 @@ It needs a graphics driver with Vulkan, and ALSA or PipeWire for sound.
 
 - Numbers are lengths (5 is a crotchet, 4 a quaver), letters are notes, 0 is a rest.
 - Up and down move the last note by a semitone; left and right change its length.
+- Space plays, with a playhead, rewind and fast forward.
+- Instruments (Ctrl+I) has the whole orchestra, organ, voices, choirs from SA to SSAATTBB, and a form for your own.
 - F1 shows all the keys. F5 lets you write notes by clicking on the stave.
 - It opens MusicXML from other programs, and exports MusicXML and PDF. Sibelius files open only on Windows with Sibelius 6 and the free Dolet 6 add-on, and that has not yet been tried with the real Sibelius.
 
