@@ -1,6 +1,6 @@
-# Score editor
+# Concento
 
-An editor for classical scores, from piano solo to full orchestra, for Windows and Linux. Notes go in from the keyboard, from picture palettes, or with the mouse, and a bar that does not add up can always be mended.
+Concento (Italian: sounds in harmony) is an editor for classical scores, from piano solo to full orchestra, for Windows and Linux. Notes go in from the keyboard, from picture palettes, or with the mouse, and a bar that does not add up can always be mended. Pages are laid out as a publisher would do it, with ready-made looks to choose from.
 
 ![The editor](picture.png)
 
@@ -10,15 +10,15 @@ This is an early version, for trying out. Keep copies of anything that matters.
 
 ## Windows
 
-Download `score-editor-windows-x64.zip`, unpack it, and run `score-editor` in the folder it makes. The program is not signed, so Windows may warn the first time: choose "More info", then "Run anyway".
+Download `concento-windows-x64.zip`, unpack it, and run `concento` in the folder it makes. The program is not signed, so Windows may warn the first time: choose "More info", then "Run anyway".
 
 ## Linux
 
 Works on Arch, CachyOS, Fedora, Debian, Ubuntu and others from about 2022 on. There is nothing to install:
 
-    tar xzf score-editor-linux-x64.tar.gz
-    cd "Score editor"
-    ./score-editor
+    tar xzf concento-linux-x64.tar.gz
+    cd Concento
+    ./concento
 
 It needs a graphics driver with Vulkan, and ALSA or PipeWire for sound.
 
@@ -29,7 +29,8 @@ It needs a graphics driver with Vulkan, and ALSA or PipeWire for sound.
 - Space plays, with a playhead, rewind and fast forward.
 - Instruments (Ctrl+I) has the whole orchestra, organ, voices, choirs from SA to SSAATTBB, and a form for your own.
 - F1 shows all the keys. F5 lets you write notes by clicking on the stave.
-- It opens MusicXML from other programs, and exports MusicXML and PDF. Sibelius files open only on Windows with Sibelius 6 and the free Dolet 6 add-on, and that has not yet been tried with the real Sibelius.
+- Layout, in the top row, has the looks, sizes, spacing and paper.
+- It opens MuseScore files, Dorico projects and MusicXML from other programs, and exports MusicXML and PDF. Sibelius files open only on Windows with Sibelius 6 and the free Dolet 6 add-on, and that has not yet been tried with the real Sibelius.
 
 ## Problems
 
