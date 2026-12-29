@@ -1,6 +1,6 @@
 # Concento
 
-Concento (Italian: sounds in harmony) is an editor for classical scores, from piano solo to full orchestra, for Windows and Linux. Notes go in from the keyboard, from picture palettes, or with the mouse, and a bar that does not add up can always be mended. Pages are laid out as a publisher would do it, with ready-made looks to choose from.
+Concento (Italian: sounds in harmony) is an editor for classical scores, from piano solo to full orchestra, for Windows, Mac and Linux. Notes go in from the keyboard, from picture palettes, or with the mouse, and a bar that does not add up can always be mended. Pages are laid out as a publisher would do it, with ready-made looks to choose from.
 
 ![The editor](picture.png)
 
@@ -11,6 +11,14 @@ This is an early version, for trying out. Keep copies of anything that matters.
 ## Windows
 
 Download `concento-windows-x64.zip`, unpack it, and run `concento` in the folder it makes. The program is not signed, so Windows may warn the first time: choose "More info", then "Run anyway".
+
+## Mac
+
+Download `concento-mac.dmg`, open it, and drag Concento to Applications. It needs macOS 13.3 or newer and runs on Apple and Intel processors.
+
+The program is not registered with Apple, so the Mac refuses to open it the first time. After that first try, go to System Settings, "Privacy & Security", and choose "Open Anyway" near the bottom.
+
+The Mac version is new. It passes the automatic tests, but nobody has used it by hand yet, so please [say](../../issues) how the sound and trackpad behave. The F keys may need the fn key held down.
 
 ## Linux
 
